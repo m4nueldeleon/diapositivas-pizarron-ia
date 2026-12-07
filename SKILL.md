@@ -304,6 +304,24 @@ La entrega sale de ahí y de `qa.json`, no de cuadrar métricas a mano:
 - Lo que quedó fuera o dudoso: fotos que faltan, pruebas que hay que conseguir o un corte que
   conviene revisar.
 
+### Si la entrega es video: reglas de todo video (7-dic-2026)
+
+Aplican a `laminas.mp4` y al montaje; los chequeos están en PROTOCOLO §6, paso 5.
+
+- **Logos reales.** En video, una marca nombrada en un renglón, tarjeta o nodo lleva su logo real (`imagen` con el
+  archivo oficial o `{{LOGO_X}}` pendiente), no solo su nombre. Un emoji o un ícono genérico en su lugar es falla (regla 10).
+- **Cierre completo.** `laminas.mp4` termina con la última lámina revelada y leída. El montaje termina con la idea
+  cerrada y la última palabra completa, con 0.18 s o más de aire; si la grabación corta la última palabra o acaba en
+  «y», «de», «que», se arregla en la grabación antes de montar.
+- **Sin pausas muertas.** El montaje no corta la grabación: las pausas de más de 0.35 s entre frases se quitan antes
+  (salvo una justificada y anotada), sin cortar palabras, y se transcribe y monta la versión ya cortada.
+- **Sin textos chiquitos de relleno.** En video, todo texto agregado mide 36 px o más (16:9 sobre 1080 de alto; 9:16
+  sobre 1080 de ancho). Lo que el motor deja más chico (los rótulos de 32 px del calendario) no va: otro diseño o más
+  grande. La firma hace de @ fijo y no cuenta; los sellos de fecha y las frases de adorno, sí.
+- **Nombres corregidos.** Cada nombre de producto o marca se escribe como en su fuente oficial. Si el ponente lo dice
+  mal, la lámina lo escribe bien y la palabra mocha se corta en la grabación. Se escucha cada corte de la grabación
+  que cae junto a un nombre propio (±1 s).
+
 ## 5. Límites honestos
 
 **Frontera.** Keynote nativo con texto editable, videos incrustados, el paquete de show y la auditoría de escenario

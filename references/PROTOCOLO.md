@@ -284,6 +284,13 @@ vista de ensayo añade voz, ACCIÓN y SI FALLA como notas privadas. El PNG, la h
    ```
 4. **Revisa `cortes.csv`** y dale una pasada al video. Si un corte cae tarde, ajusta esa `voz` o
    pon `anclas` explícitas en la lámina.
+5. **Antes de entregar el video** (`laminas.mp4` o montaje), las reglas de todo video del 7-dic-2026 (SKILL §4):
+   - [ ] Cada marca nombrada en pantalla lleva su logo real; ninguna con emoji o ícono genérico.
+   - [ ] La última palabra se oye completa, con 0.18 s o más de aire, y la última frase cierra la idea; en
+     `laminas.mp4`, la última lámina termina de revelarse.
+   - [ ] Ninguna pausa de más de 0.35 s entre frases en la grabación montada, salvo las justificadas y anotadas.
+   - [ ] Ningún texto agregado de menos de 36 px (salvo la firma) ni sellos de fecha o frases de adorno.
+   - [ ] Nombres de producto y marca verificados en su fuente; cada corte junto a un nombre propio, escuchado.
 
 Las láminas `camara` dejan ver la grabación. Todo lo demás cubre la cámara a pantalla completa,
 como en la referencia.
