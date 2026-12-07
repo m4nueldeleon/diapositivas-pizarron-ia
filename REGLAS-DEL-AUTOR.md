@@ -80,3 +80,5 @@ Cuando el usuario corrija algo, la regla va aquí en una línea y su historia en
 - La primera nota es la de `primer_render` y no se reemplaza. Si retocas después, dilo.
 - Nunca quites un beat de venta (caso, prueba, precio, garantía, llamado) ni un hueco declarado para subir la nota.
 - Si una regla de QA contradice un cuadro de la referencia, gana el cuadro. Repórtalo, no lo esquives.
+- Si la entrega es video, pasa las reglas de todo video (SKILL §4): logo real por marca, cierre completo, sin pausas
+  de más de 0.35 s, ningún texto de menos de 36 px y nombres verificados.

@@ -92,6 +92,20 @@ motor y mantenimiento vive en CLAUDE.md.
 
 ## Entradas recientes
 
+## 2026-12-07 · Reglas de todo video en la salida de video
+
+- **Qué pasó:** al revisar videos de prueba de otros formatos, el autor encontró marcas con ícono genérico en vez de
+  su logo, un video que cortaba la última palabra y quedaba fuera de contexto, pausas muertas, textos chiquitos de
+  relleno («oct 2026» se leyó como «2016») y un nombre de producto mal dicho que nadie corrigió. Pidió que ningún video,
+  en ninguna skill, vuelva a salir así.
+- **Qué se aprendió:** el deck podía pasar QA y el video salir con esas fallas: la regla 10 no exigía logo a una marca
+  solo nombrada en el texto, el calendario conserva rótulos de 32 px y el montaje no corta la grabación, así que sus
+  pausas y su final dependen de lo que llega.
+- **Qué cambió:** `SKILL.md` §4 («Si la entrega es video») con las reglas 1, 3, 4, 5 y 7 de todo video: logo real por
+  marca nombrada, cierre completo con 0.18 s de aire, pausas de más de 0.35 s fuera antes de montar, ningún texto de
+  menos de 36 px salvo la firma y nombres verificados. Chequeos en `references/PROTOCOLO.md` §6 (paso 5) y una línea en
+  `REGLAS-DEL-AUTOR.md` («Entregar»). QA y el motor no cambian: estos chequeos son de revisión, no automáticos.
+
 ## 2026-10-21 · Actualización general de skills
 
 - **Qué cambió:** este archivo pasó de 576 líneas a reglas destiladas + las entradas completas de las rondas 19 a 21; el
